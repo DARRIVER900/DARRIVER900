@@ -26,7 +26,4 @@ Desarrolladora **Frontend** con enfoque en **UI/UX** y análisis de **Data**. Me
 ---
 
 ### 📊 Actividad en GitHub
-
-*(Reemplaza `TU_USUARIO` por tu nombre de usuario real de GitHub)*
-
 ![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=DARRIVER900&show_icons=true&theme=tokyonight&hide_border=true)
